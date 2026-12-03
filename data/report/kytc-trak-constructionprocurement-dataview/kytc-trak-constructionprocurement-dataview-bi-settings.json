@@ -3,7 +3,7 @@
   "datasetLabel": "Construction Procurement",
   "description": "Matches the Awarded Projects dashboard Data View. Data supplied by Kentucky Transportation Cabinet.",
   "dashboardLocation": "https://trak.kytc.ky.gov/Awarded_Projects",
-  "totalRecords": 5256,
+  "totalRecords": 5282,
   "dimensions": [
     "District",
     "County"
