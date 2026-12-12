@@ -3,7 +3,7 @@
   "datasetLabel": "Roadway Weather Event Expenditures",
   "description": "Matches the Emergency Response dashboard Data View. Data supplied by Kentucky Transportation Cabinet.",
   "dashboardLocation": "https://trak.kytc.ky.gov/Maintenance_EmergencyResponse",
-  "totalRecords": 3657,
+  "totalRecords": 3658,
   "dimensions": [
     "District",
     "County"
