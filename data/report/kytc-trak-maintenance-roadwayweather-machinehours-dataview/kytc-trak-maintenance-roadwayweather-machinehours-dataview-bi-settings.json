@@ -3,7 +3,7 @@
   "datasetLabel": "Roadway Weather Machine Hours",
   "description": "Matches the Snow and Ice dashboard Data View. Data supplied by Kentucky Transportation Cabinet.",
   "dashboardLocation": "https://trak.kytc.ky.gov/Maintenance_SNIC",
-  "totalRecords": 11992,
+  "totalRecords": 11999,
   "dimensions": [
     "District",
     "County"
