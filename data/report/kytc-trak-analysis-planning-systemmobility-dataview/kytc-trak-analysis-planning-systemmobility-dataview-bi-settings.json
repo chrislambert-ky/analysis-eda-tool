@@ -3,7 +3,7 @@
   "datasetLabel": "System Mobility (DVMT)",
   "description": "Matches the Travel Flow dashboard Data View. Data supplied by Kentucky Transportation Cabinet.",
   "dashboardLocation": "https://trak.kytc.ky.gov/Travel_Flow",
-  "totalRecords": 600,
+  "totalRecords": 480,
   "dimensions": [
     "District",
     "County"

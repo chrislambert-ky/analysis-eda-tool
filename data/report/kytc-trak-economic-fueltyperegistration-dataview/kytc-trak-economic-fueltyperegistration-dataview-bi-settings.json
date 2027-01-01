@@ -3,7 +3,7 @@
   "datasetLabel": "Vehicle Registrations by Fuel Type",
   "description": "Matches the Vehicle Registrations dashboard Data View. Data supplied by Kentucky Transportation Cabinet.",
   "dashboardLocation": "https://trak.kytc.ky.gov/VehicleRegistrations",
-  "totalRecords": 723,
+  "totalRecords": 603,
   "dimensions": [
     "District",
     "County"
